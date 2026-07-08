@@ -1,6 +1,6 @@
 # Repo Health
 
-Generated: 2026-07-08T06:29:37.031Z
+Generated: 2026-07-08T06:30:29.916Z
 
 `mission-control` is intentionally excluded from the default scan. Run `node scripts/repo-health.mjs --include-mission-control` when it is time to bring it back.
 
@@ -8,6 +8,8 @@ Generated: 2026-07-08T06:29:37.031Z
 
 - appkit: review 1 dirty or untracked file.
 - base-layer: review 6 dirty or untracked files.
+- browningtons: push 1 local commit.
+- browningtons: review 1 dirty or untracked file.
 - claude-skills: review 2 dirty or untracked files.
 - economic-dashboard: review 1 dirty or untracked file.
 - golden-data-astro: review 3 dirty or untracked files.
@@ -24,7 +26,7 @@ Generated: 2026-07-08T06:29:37.031Z
 |---|---|---|---|---|---|---|---|---|---|
 | appkit | Invest | agent/add-ci | synced | 1 | 1 | build, test, lint, typecheck | yes | yes | 2026-07-07 6313678 Add CI workflow |
 | base-layer | Invest | agent/add-readme | synced | 6 | 4 | build, test, lint | yes | no | 2026-07-07 7d90536 Add project README |
-| browningtons | Operate | agent/repo-health-command-center | synced | clean | none | - | yes | no | 2026-07-08 ae69df4 Add repo health command center |
+| browningtons | Operate | agent/repo-health-command-center | ahead 1 | 1 | none | - | yes | no | 2026-07-08 df9a610 Document release contract |
 | claude-skills | Invest | main | synced | 2 | none | - | yes | no | 2026-07-08 673753d meseeks-capture: retire project routing (projects cut from the app) |
 | debt-snowball-dolphin | Maintain | claude/amazing-bell-q6y6kl | synced | clean | 1 | build, test, lint | yes | no | 2026-06-16 55777cf test(useAuth): cover admin URL token + logo-tap toggle to clear coverage gate |
 | deseret-xeriscaping | Maintain | main | synced | clean | 1 | build, test, lint | yes | no | 2026-06-30 8ad0a53 /measure: optional AI yard-photo overlay ("see it in your yard") |

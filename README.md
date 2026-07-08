@@ -41,6 +41,8 @@ That writes `repo-health.md` with branch state, dirty-file counts, CI presence, 
 node scripts/repo-health.mjs --include-mission-control
 ```
 
+The companion [release contract](docs/release-contract.md) keeps PR, merge, deploy, and weekly sweep expectations in one place.
+
 ### What You Will See Here
 
 Some repos are polished public demos. Some are family tools. Some are product experiments that became reusable infrastructure. A lot of the most useful things I build are private, but the public projects show the pattern: practical apps, real constraints, clean handoffs, and a strong bias toward shipping.
