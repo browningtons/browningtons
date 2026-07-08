@@ -27,6 +27,22 @@ React, TypeScript, Supabase, Stripe, Vercel, data pipelines, product judgment. U
 - Ship the smallest useful version.
 - Keep the code understandable enough that the next version is easy.
 
+### Repo Health
+
+This profile repo also carries a small local command center for keeping the public repos tidy:
+
+```sh
+node scripts/repo-health.mjs
+```
+
+That writes `repo-health.md` with branch state, dirty-file counts, CI presence, npm scripts, README/license coverage, and the last commit across sibling repos in the workspace. `mission-control` is excluded by default until it is time to work on it again.
+
+```sh
+node scripts/repo-health.mjs --include-mission-control
+```
+
+The companion [release contract](docs/release-contract.md) keeps PR, merge, deploy, and weekly sweep expectations in one place.
+
 ### What You Will See Here
 
 Some repos are polished public demos. Some are family tools. Some are product experiments that became reusable infrastructure. A lot of the most useful things I build are private, but the public projects show the pattern: practical apps, real constraints, clean handoffs, and a strong bias toward shipping.
